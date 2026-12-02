@@ -1,0 +1,18 @@
+{
+  "note": "Dán thêm người từ simulator vào bản sao ảnh thật vì ảnh thật chỉ có 12 person, kỳ vọng tăng AP50 person.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_person": 4
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

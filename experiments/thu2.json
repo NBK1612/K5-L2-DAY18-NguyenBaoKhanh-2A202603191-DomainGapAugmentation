@@ -1,0 +1,12 @@
+{
+  "note": "Giảm synth từ 200 xuống 100 để xem ít ảnh mô phỏng hơn có giữ được AP50 và tăng precision không.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

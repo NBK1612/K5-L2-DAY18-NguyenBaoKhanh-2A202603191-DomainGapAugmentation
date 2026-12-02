@@ -1,0 +1,85 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Dán thêm người từ simulator vào bản sao ảnh thật vì ảnh thật chỉ có 12 person, kỳ vọng tăng AP50 person.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_person": 4
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 30
+  },
+  "device": "0",
+  "train_seconds": 75,
+  "labels": "1283c33de067",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 32,
+        "tp": 17,
+        "fp": 7,
+        "ap50": 63.8,
+        "recall": 53.1,
+        "precision": 70.8
+      },
+      "car": {
+        "support": 108,
+        "tp": 62,
+        "fp": 14,
+        "ap50": 65.3,
+        "recall": 57.4,
+        "precision": 81.6
+      },
+      "all": {
+        "support": 140,
+        "tp": 79,
+        "fp": 21,
+        "ap50": 64.5,
+        "recall": 56.4,
+        "precision": 79.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

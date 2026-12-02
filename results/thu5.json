@@ -1,0 +1,86 @@
+{
+  "name": "thu5",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Dán thêm ô tô từ simulator như đã làm với người ở thu4, kỳ vọng tăng AP50 car với xe nhỏ ở xa.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_person": 4,
+      "paste_car": 4
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 30
+  },
+  "device": "0",
+  "train_seconds": 75,
+  "labels": "1283c33de067",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 32,
+        "tp": 13,
+        "fp": 7,
+        "ap50": 59.9,
+        "recall": 40.6,
+        "precision": 65.0
+      },
+      "car": {
+        "support": 108,
+        "tp": 62,
+        "fp": 12,
+        "ap50": 64.6,
+        "recall": 57.4,
+        "precision": 83.8
+      },
+      "all": {
+        "support": 140,
+        "tp": 75,
+        "fp": 19,
+        "ap50": 62.2,
+        "recall": 53.6,
+        "precision": 79.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.7,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}
